@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>408107</title>
+  <script>
+    window.addEventListener("DOMContentLoaded", function() {
+      var qs = window.location.search;
+      if (qs && qs.length > 1) {
+        var arrStr = qs.substring(1);
+        try {
+          var arr = JSON.parse(arrStr);
+        } catch (e) {
+          return;
+        }
+        if (!Array.isArray(arr)) {
+          return;
+        }
+        var nums = arr.map(function(x) {
+          return Number(x);
+        });
+        nums.sort(function(a, b) {
+          return a - b;
+        });
+        document.title = nums.toString();
+        var h4 = document.getElementById("loginH4");
+        if (h4) {
+          h4.textContent = "твой_логин: " + nums.toString();
+        }
+      }
+    });
+  </script>
+</head>
+<body>
+  <h4 id="loginH4">408107</h4>
+</body>
+</html>
