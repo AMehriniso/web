@@ -1,36 +1,24 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Сортировка массива</title>
+<title>Страница HTML5</title>
+<meta charset="utf-8">
 </head>
 <body>
-    <h4>408107</h4> 
-    <script>
-        const url = window.location.href;
-        let param = url.substring(url.indexOf("?")+1);
-        
-        function isPrime(num) {
-        for (let i = 2; i < num; i++) {
-            if (num % i === 0) return false;
-        }
-        return num !== 1;
+
+<h4>igor</h4>
+
+<button id="bt" onclick="
+const article = document.createElement('article');
+document.body.appendChild(article);
+
+for (let i = 0; i < 1000; i++) {
+const div = document.createElement('div');
+div.id = 'i' + i;
+div.innerText = 'Элемент DIV с id = ' + div.id;
+article.appendChild(div);
 }
+">Выполнить задание</button>
 
-        param = +param;
-        let cnt = 1;
-        for (let i = 3; i <= param; i++) {
-                if (isPrime(i)) cnt++;
-        }
-
-        const answer = cnt.toString();
-
-            // Выводим результат в заголовок окна
-            document.title = answer;
-
-
-        
-    </script>
 </body>
 </html>
